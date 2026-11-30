@@ -480,6 +480,62 @@ try {
     assert.match(chapters.rail, name, `missing rail card ${name}`);
   }
   assert.doesNotMatch(chapters.rail, /Supfy|ShopMind|Sneakers New/);
+
+  const roleButtons = await page.$$eval(".c2-roles-chips button", (els) =>
+    els.map((el) => ({
+      text: (el.textContent || "").replace(/\s+/g, " ").trim(),
+      pressed: el.getAttribute("aria-pressed"),
+    })),
+  );
+  assert.equal(roleButtons.length, 4, "role filter buttons (all + three roles)");
+  assert.equal(roleButtons.filter((button) => button.pressed === "true").length, 1, "one active role chip");
+  assert.ok(roleButtons.some((button) => /Automação com IA/.test(button.text)));
+  assert.ok(roleButtons.some((button) => /Dados e FDE/.test(button.text)));
+  assert.ok(roleButtons.some((button) => /Front-end/.test(button.text)));
+
+  const allCards = await page.$$eval(".c2-proof", (els) =>
+    els.map((el) => ({
+      text: el.textContent || "",
+      links: [...el.querySelectorAll("a")].map((a) => a.getAttribute("href") || ""),
+    })),
+  );
+  assert.ok(allCards.length >= 8, "proof cards on home");
+  for (const card of allCards) {
+    assert.ok(card.links.length >= 1, "proof card without a link");
+    for (const href of card.links) assert.ok(href.length > 0, "empty proof link");
+  }
+  assert.ok(allCards.some((card) => /ShopMind/.test(card.text) && card.links.includes("https://shopmind-agent.vercel.app/api/evals")), "ShopMind evidence link");
+  assert.ok(allCards.some((card) => /Supfy/.test(card.text)), "Supfy proof card");
+  assert.ok(allCards.some((card) => /CalcSeller/.test(card.text)), "CalcSeller proof card");
+  assert.ok(allCards.some((card) => /Cliente/.test(card.text)), "client work keeps its label");
+
+  await page.evaluate(() => {
+    const button = [...document.querySelectorAll(".c2-roles-chips button")].find((el) =>
+      /Automação com IA/.test(el.textContent || ""),
+    );
+    if (button instanceof HTMLElement) button.click();
+  });
+  const autoCards = await page.$$eval(".c2-proof", (els) => els.map((el) => el.textContent || ""));
+  assert.ok(autoCards.length >= 2, "automation filter keeps proofs");
+  assert.ok(autoCards.some((text) => /ShopMind/.test(text)), "automation filter should keep ShopMind");
+  assert.ok(!autoCards.some((text) => /Sneakers New/.test(text)), "automation filter should drop front-end client work");
+
+  await page.evaluate(() => {
+    const button = [...document.querySelectorAll(".c2-roles-chips button")].find((el) =>
+      /Front-end/.test(el.textContent || ""),
+    );
+    if (button instanceof HTMLElement) button.click();
+  });
+  const frontCards = await page.$$eval(".c2-proof", (els) => els.map((el) => el.textContent || ""));
+  assert.ok(frontCards.some((text) => /Sneakers New/.test(text)), "front-end filter should keep client storefronts");
+  assert.ok(!frontCards.some((text) => /ShopMind/.test(text)), "front-end filter should drop the agent");
+
+  const proofOverflow = await page.evaluate(() => {
+    const section = document.querySelector(".c2-proofs");
+    if (!section) return true;
+    return section.scrollWidth > section.clientWidth + 1;
+  });
+  assert.equal(proofOverflow, false, "proof section overflows horizontally");
   assert.deepEqual(
     await page.$$eval('[data-gallery="supfy"] figure img', (els) => els.map((el) => decodeURIComponent(new URL(el.currentSrc || el.src).searchParams.get("url") || ""))),
     ["/thumbnails/supfy-screenshot-card.webp", "/thumbnails/supfy-screenshot-mobile.webp", "/c2/supfy-catalog.png"],
