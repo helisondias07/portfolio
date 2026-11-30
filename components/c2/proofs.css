@@ -3,19 +3,19 @@
 .c2-proofs-intro{max-width:64ch;margin:var(--s3) 0 var(--s4);font-size:1.05rem;line-height:1.6;opacity:.78}
 .c2-roles-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--s3)}
 .c2-roles-chips button{
-  display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid currentColor;border-radius:999px;
-  background:transparent;font:inherit;font-size:.92rem;letter-spacing:.01em;cursor:pointer;opacity:.7;transition:opacity .2s,background .2s,color .2s
+  display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid color-mix(in srgb,var(--ink) 32%,transparent);border-radius:999px;
+  background:transparent;color:var(--ink);font:inherit;font-size:.92rem;letter-spacing:.01em;cursor:pointer;opacity:.72;transition:opacity .2s,background .2s,color .2s,border-color .2s
 }
 .c2-roles-chips button span{font-variant-numeric:tabular-nums;opacity:.6}
-.c2-roles-chips button:hover{opacity:1}
-.c2-roles-chips button.on{opacity:1;background:#211512;color:#FAF7F4;border-color:#211512}
-.c2-roles-chips button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.c2-roles-chips button:hover{opacity:1;border-color:var(--ink)}
+.c2-roles-chips button.on{opacity:1;background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.c2-roles-chips button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .c2-proofs-count{margin:0 0 var(--s4);font-size:.9rem;letter-spacing:.04em;text-transform:uppercase;opacity:.6}
 .c2-proofs-count b{font-variant-numeric:tabular-nums}
 .c2-proof-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3)}
 .c2-proof{
-  display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid rgba(33,21,18,.16);border-radius:var(--rad,18px);
-  background:rgba(250,247,244,.6);min-width:0
+  display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid var(--ln);border-radius:var(--rad,18px);
+  background:var(--card);color:var(--ink);min-width:0
 }
 .c2-proof-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 .c2-proof-top h3{font-size:1.25rem;line-height:1.15;margin:0}
@@ -26,11 +26,11 @@
 .c2-proof-limit{opacity:.66}
 .c2-proof-assoc{margin:0;font-size:.78rem;letter-spacing:.03em;text-transform:uppercase;opacity:.5}
 .c2-proof-evidence{
-  align-self:flex-start;font-size:.82rem;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px
+  align-self:flex-start;font-size:.82rem;font-weight:600;text-decoration:none;color:inherit;border-bottom:1px solid currentColor;padding-bottom:1px
 }
-.c2-proof-evidence:focus-visible,.c2-proof-links a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.c2-proof-evidence:focus-visible,.c2-proof-links a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .c2-proof-links{display:flex;flex-wrap:wrap;gap:6px 16px;margin:auto 0 0;padding-top:6px}
-.c2-proof-links a{font-size:.88rem;font-weight:600;text-decoration:none;border-bottom:1px solid transparent}
+.c2-proof-links a{font-size:.88rem;font-weight:600;text-decoration:none;color:inherit;border-bottom:1px solid transparent}
 .c2-proof-links a:hover{border-bottom-color:currentColor}
 @media (max-width:1000px){.c2-proof-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){
