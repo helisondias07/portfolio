@@ -129,7 +129,10 @@ const EXTERNAL: RoleCardSeed[] = [
     demo: "https://portfolio-painel-ia.vercel.app",
     repo: "https://github.com/helisondias07/portfolio-painel-ia",
     evidence: {
-      label: ["15 de 20 acertos no holdout inédito (75%)", "15 of 20 on the unseen holdout (75%)"],
+      label: [
+        "30/30 no conjunto de ajuste · 15/20 no holdout inédito (75%)",
+        "30/30 on the tuning set · 15/20 on the unseen holdout (75%)",
+      ],
       href: "https://github.com/helisondias07/portfolio-painel-ia#readme",
     },
   },
