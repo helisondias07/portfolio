@@ -507,6 +507,8 @@ try {
   assert.ok(allCards.some((card) => /ShopMind/.test(card.text) && card.links.includes("https://shopmind-agent.vercel.app/api/evals")), "ShopMind evidence link");
   assert.ok(allCards.some((card) => /Supfy/.test(card.text)), "Supfy proof card");
   assert.ok(allCards.some((card) => /CalcSeller/.test(card.text)), "CalcSeller proof card");
+  assert.ok(allCards.some((card) => /Raiz \/ Insights/.test(card.text) && card.links.includes("https://portfolio-painel-ia.vercel.app")), "Painel IA proof card");
+  assert.ok(allCards.some((card) => card.links.includes("https://github.com/helisondias07/portfolio-painel-ia#readme")), "Painel IA evaluation link");
   assert.ok(allCards.some((card) => /Cliente/.test(card.text)), "client work keeps its label");
 
   await page.evaluate(() => {

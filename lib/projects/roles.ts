@@ -107,6 +107,33 @@ const CURATED: Record<string, Curated> = {
 /** Authored work that lives outside the portfolio catalog (no case page). */
 const EXTERNAL: RoleCardSeed[] = [
   {
+    id: "painel-ia",
+    name: "Raiz / Insights",
+    roles: ["automacao", "dados", "front"],
+    proves: [
+      "Painel que responde receita, ticket e recompra em português, com SQL somente leitura sobre dados sintéticos.",
+      "A dashboard that answers revenue, average ticket and repeat-purchase questions in Portuguese, with read-only SQL over synthetic data.",
+    ],
+    goal: [
+      "Responder pergunta de operação sem depender de relatório manual.",
+      "Answer operations questions without depending on a manual report.",
+    ],
+    contribution: [
+      "Seed sintético reproduzível, agente SQL local (Qwen 2.5 Coder), executor somente leitura e avaliação com 20 perguntas inéditas.",
+      "Reproducible synthetic seed, local SQL agent (Qwen 2.5 Coder), read-only executor and an evaluation with 20 unseen questions.",
+    ],
+    limits: [
+      "Dados fictícios; a demo pública usa respostas pré-geradas, sem LLM; o holdout é pequeno e foi executado uma vez.",
+      "Fictional data; the public demo uses pre-generated answers, no LLM; the holdout is small and was run once.",
+    ],
+    demo: "https://portfolio-painel-ia.vercel.app",
+    repo: "https://github.com/helisondias07/portfolio-painel-ia",
+    evidence: {
+      label: ["15 de 20 acertos no holdout inédito (75%)", "15 of 20 on the unseen holdout (75%)"],
+      href: "https://github.com/helisondias07/portfolio-painel-ia#readme",
+    },
+  },
+  {
     id: "supfy",
     name: "Supfy",
     roles: ["automacao", "dados"],

@@ -23,7 +23,7 @@ test("filters return only cards tagged for the role", () => {
 });
 
 test("the three authored proofs are curated with demo and limits", () => {
-  for (const id of ["shopmind", "supfy", "calcseller"]) {
+  for (const id of ["shopmind", "supfy", "calcseller", "painel-ia"]) {
     const card = cards.find((item) => item.id === id);
     assert.ok(card, `missing ${id}`);
     assert.ok(card.demo?.startsWith("https://"), `${id} has no demo`);
