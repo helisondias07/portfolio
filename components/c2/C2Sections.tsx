@@ -4,6 +4,7 @@ import Image from "next/image";
 import { dict, type Segment } from "@/lib/i18n/dict";
 import { getLang, subscribe } from "@/lib/i18n/store";
 import { FEATURED_ORDER, railItems } from "@/lib/projects/rail";
+import RoleProofs from "./RoleProofs";
 import Tx from "../Tx";
 import { startC2 } from "./motion";
 import "./c2.css";
@@ -168,6 +169,8 @@ export default function C2Sections() {
           </article>
         ))}
       </section>
+
+      <RoleProofs />
 
       <section className="c2-sec c2-more" aria-labelledby="c2-more-h" data-rail>
         <div className="c2-rail-pin">
