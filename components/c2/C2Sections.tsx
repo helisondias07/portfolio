@@ -91,6 +91,12 @@ export default function C2Sections() {
               en="I'm Helison, an AI Engineer and Full Stack Developer with 3 years of experience shipping production software: freelance projects since 2023 and Grupo Oásis since 2024. I build AI agents and multi-agent systems, LLM-powered products and automations, backed by full-stack engineering and a growing focus on data and analytics."
             />
           </p>
+          <ul className="portfolio-keywords">
+            <li><Tx pt="Amplo conhecimento de TypeScript, JavaScript, React, Next.js e REST APIs, criando storefronts de mais de 15 lojas virtuais em produção (Wake, Nuvemshop)." en="Extensive knowledge of TypeScript, JavaScript, React, Next.js and REST APIs, building storefronts for 15+ e-commerce stores live in production (Wake, Nuvemshop)." /></li>
+            <li><Tx pt="Experiência sólida construindo agentes de IA e apps com LLM: tool/function calling, MCP, n8n, Node.js, webhooks e API oficial do WhatsApp Business, com transbordo para humano." en="Solid experience building AI agents and LLM apps: tool/function calling, MCP, n8n, Node.js, webhooks and the WhatsApp Business API, with human handoff." /></li>
+            <li><Tx pt="Experiência prática com sistemas multiagente, RAG, LangGraph, guardrails e avaliações automatizadas de LLM; Python (FastAPI, pandas, pytest); Playwright E2E, Docker e CI/CD com GitHub Actions." en="Hands-on experience with multi-agent systems, RAG, LangGraph, guardrails and automated LLM evals; Python (FastAPI, pandas, pytest); Playwright E2E, Docker and GitHub Actions CI/CD." /></li>
+            <li><Tx pt="Conhecimento sólido de SQL (PostgreSQL, SQLite, MySQL), Text-to-SQL, pipelines de dados e análise de testes A/B." en="Solid knowledge of SQL (PostgreSQL, SQLite, MySQL), Text-to-SQL, data pipelines and A/B test analysis." /></li>
+          </ul>
           <dl className="portfolio-stats">
             <div><dt>15+</dt><dd><Tx pt="lojas em produção" en="stores in production" /></dd></div>
             <div><dt>30+</dt><dd><Tx pt="agentes especialistas na operação" en="specialist agents in my operation" /></dd></div>

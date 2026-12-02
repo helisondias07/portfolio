@@ -14,6 +14,9 @@
 .portfolio-eyebrow{margin:0 0 22px;color:var(--mu);font:500 12px/1.4 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase}
 .portfolio-section h2{max-width:17ch;font-size:clamp(38px,6vw,76px);line-height:1;letter-spacing:-.05em}
 .portfolio-lede{max-width:70ch;margin-top:28px;color:var(--mu);font-size:clamp(18px,2vw,22px);line-height:1.65}
+.portfolio-keywords{display:grid;gap:12px;max-width:82ch;margin:24px 0 0;padding:0;list-style:none}
+.portfolio-keywords li{position:relative;padding-left:20px;color:var(--mu);line-height:1.6}
+.portfolio-keywords li::before{position:absolute;left:0;color:var(--gd);content:"•"}
 .portfolio-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px;padding-top:20px;border-top:1px solid var(--ln)}
 .portfolio-stats dt{font-size:clamp(32px,5vw,54px);font-weight:600;letter-spacing:-.05em}
 .portfolio-stats dd{margin-top:6px;color:var(--mu);font-size:14px;line-height:1.4}
