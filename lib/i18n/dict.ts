@@ -109,9 +109,9 @@ const stackBody = "React, Next.js, Vue.js, TypeScript, JavaScript, HTML5, CSS3, 
 export const dict: Record<Lang, Dict> = {
   pt: {
     meta: {
-      title: "Helison Dias — Frontend Developer & IA Engineer",
+      title: "Helison Dias — AI Engineer · Full Stack Engineer · Data Engineer",
       description:
-        "Helison Dias — dev full stack com foco em IA. E-commerce (Wake, Nuvemshop), React, Next.js e TypeScript. Bom Jardim, RJ (remoto).",
+        "Helison Dias — AI Engineer, desenvolvedor Full Stack e de Dados. Agentes de IA, produtos com LLM e software em produção para mais de 15 lojas.",
       htmlLang: "pt-BR",
       locale: "pt_BR",
     },
@@ -126,10 +126,10 @@ export const dict: Record<Lang, Dict> = {
     langToggle: { label: "Idioma: português. Mudar para inglês" },
     theme: { label: "Alternar tema claro/escuro" },
     hero: {
-      tag: "dev full stack com foco em IA",
+      tag: "AI Engineer · Full Stack Engineer · Data Engineer",
       name: "Helison Dias",
-      role: "dev full stack com foco em IA",
-      headline: "LangGraph, Wake, Next.js, React, TypeScript",
+      role: "AI Engineer · Full Stack Engineer · Data Engineer",
+      headline: "AI Engineer · Full Stack Engineer · Data Engineer",
       ctaProjects: "Ver projetos",
       ctaContact: "Falar comigo",
       terminal: "Terminal",
@@ -147,12 +147,13 @@ export const dict: Record<Lang, Dict> = {
       cmds: [
         ["sobreMim", [
           ["", "Helison Dias"],
-          ["", "dev full stack com foco em IA"],
+          ["", "AI Engineer · Full Stack Engineer · Data Engineer"],
           ["", "Bom Jardim, RJ (remoto)"],
         ]],
         ["exp", [
-          ["jan/2025 – atual", "Dev Frontend Júnior · Agência Oásis"],
-          ["abr/2024 – jan/2025", "Estagiário Frontend · Agência Oásis"],
+          ["jan/2025 – atual", "Full Stack Developer · AI Automation Engineer · Grupo Oásis"],
+          ["abr/2024 – jan/2025", "Front-end Developer Intern · E-commerce Developer · Grupo Oásis"],
+          ["out/2023 – abr/2024", "Freelance Web Developer"],
         ]],
         ["stack", [
           ["frontend", "React · Next.js · Vue.js · TypeScript"],
@@ -170,29 +171,11 @@ export const dict: Record<Lang, Dict> = {
     },
     about: {
       kicker: "Sobre",
-      bio: [
-        ["Sou Helison, desenvolvedor", false],
-        ["frontend", true],
-        ["há mais de 2 anos na Agência Oásis, de estagiário a júnior, unindo", false],
-        ["e-commerce", true],
-        ["e", false],
-        ["automação com IA", true],
-        [". Entrego storefronts em", false],
-        ["React, Next.js, Vue.js e TypeScript", true],
-        ["na plataforma", false],
-        ["Wake", true],
-        ["e participei da publicação de", false],
-        ["mais de 10 lojas", true],
-        ["em produção, com listagens dinâmicas, filtros em tempo real, checkout e campanhas de alto tráfego. Também atuo com migrações e temas na", false],
-        ["Nuvemshop", true],
-        [". No dia a dia, trabalho com", false],
-        ["agentes de IA", true],
-        ["e seus ecossistemas para automatizar tarefas e acelerar o desenvolvimento. Estou em Bom Jardim, RJ, trabalhando remoto.", false],
-      ],
+      bio: [["Sou Helison, AI Engineer e desenvolvedor Full Stack com 3 anos de experiência em software de produção, freelas desde 2023 e Grupo Oásis desde 2024. Construo agentes e produtos com LLM, com foco crescente em dados e analytics. Mais de 15 lojas de e-commerce em produção.", false]],
       counters: {
         years: "anos e",
         months: "meses",
-        yearsAria: "2 anos e 6 meses",
+        yearsAria: "3 anos de experiência",
         experience: "experiência em tecnologia",
       },
       skills: [
@@ -252,7 +235,7 @@ export const dict: Record<Lang, Dict> = {
       kicker: "Contato",
       lets: "Vamos",
       talk: "conversar?",
-      lede: "Frontend Developer, e-commerce e automação com IA. Aberto a oportunidades remotas. Fale comigo por onde preferir.",
+      lede: "AI Engineer e desenvolvedor Full Stack com experiência em agentes de IA, e-commerce e automação. Aberto a oportunidades remotas.",
       email: "E-mail",
       cv: "Baixar CV",
       location: "Bom Jardim, RJ (remoto)",
@@ -277,9 +260,9 @@ export const dict: Record<Lang, Dict> = {
   },
   en: {
     meta: {
-      title: "Helison Dias — Frontend Developer & AI Engineer",
+      title: "Helison Dias — AI Engineer · Full Stack Engineer · Data Engineer",
       description:
-        "Helison Dias — full-stack developer focused on AI. E-commerce (Wake, Nuvemshop), React, Next.js, and TypeScript. Bom Jardim, RJ (remote).",
+        "Helison Dias — AI Engineer, Full Stack Developer and Data Engineer. AI agents, LLM-powered products and production software for 15+ stores.",
       htmlLang: "en",
       locale: "en_US",
     },
@@ -294,10 +277,10 @@ export const dict: Record<Lang, Dict> = {
     langToggle: { label: "Language: English. Switch to Portuguese" },
     theme: { label: "Toggle light and dark theme" },
     hero: {
-      tag: "full-stack developer focused on AI",
+      tag: "AI Engineer · Full Stack Engineer · Data Engineer",
       name: "Helison Dias",
-      role: "full-stack developer focused on AI",
-      headline: "LangGraph, Wake, Next.js, React, TypeScript",
+      role: "AI Engineer · Full Stack Engineer · Data Engineer",
+      headline: "AI Engineer · Full Stack Engineer · Data Engineer",
       ctaProjects: "See work",
       ctaContact: "Get in touch",
       terminal: "Terminal",
@@ -319,8 +302,9 @@ export const dict: Record<Lang, Dict> = {
           ["", "Bom Jardim, RJ (remote)"],
         ]],
         ["exp", [
-          ["Jan 2025 – present", "Junior Frontend Developer · Agência Oásis"],
-          ["Apr 2024 – Jan 2025", "Frontend Intern · Agência Oásis"],
+          ["Jan 2025 – Present", "Full Stack Developer · AI Automation Engineer · Grupo Oásis"],
+          ["Apr 2024 – Jan 2025", "Front-end Developer Intern · E-commerce Developer · Grupo Oásis"],
+          ["Oct 2023 – Apr 2024", "Freelance Web Developer"],
         ]],
         ["stack", [
           ["frontend", "React · Next.js · Vue.js · TypeScript"],
@@ -338,29 +322,11 @@ export const dict: Record<Lang, Dict> = {
     },
     about: {
       kicker: "About",
-      bio: [
-        ["I'm Helison, a", false],
-        ["frontend", true],
-        ["developer with over 2 years at Agência Oásis, from intern to junior, working across", false],
-        ["e-commerce", true],
-        ["and", false],
-        ["AI automation", true],
-        [". I ship storefronts in", false],
-        ["React, Next.js, Vue.js, and TypeScript", true],
-        ["on the", false],
-        ["Wake", true],
-        ["platform, and I've been part of launching", false],
-        ["more than 10 stores", true],
-        ["to production, with dynamic listings, real-time filters, checkout, and high-traffic campaigns. I also work on migrations and themes on", false],
-        ["Nuvemshop", true],
-        [". Day to day, I work with", false],
-        ["AI agents", true],
-        ["and their ecosystems to automate tasks and speed up development. I'm based in Bom Jardim, RJ, working remotely.", false],
-      ],
+      bio: [["I'm Helison, an AI Engineer and Full Stack Developer with 3 years of experience shipping production software, freelance projects since 2023 and Grupo Oásis since 2024. I build AI agents and LLM products, with a growing focus on data and analytics. 15+ e-commerce stores in production.", false]],
       counters: {
         years: "years,",
         months: "months",
-        yearsAria: "2 years and 6 months",
+        yearsAria: "3 years of experience",
         experience: "experience in tech",
       },
       skills: [
@@ -420,7 +386,7 @@ export const dict: Record<Lang, Dict> = {
       kicker: "Contact",
       lets: "Let's",
       talk: "talk?",
-      lede: "Frontend developer working across e-commerce and AI automation. Open to remote roles. Get in touch however you prefer.",
+      lede: "AI Engineer and Full Stack Developer working across AI agents, e-commerce and automation. Open to remote roles.",
       email: "Email",
       cv: "Download CV",
       location: "Bom Jardim, RJ (remote)",

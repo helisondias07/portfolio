@@ -28,14 +28,7 @@ export function langCookieAssignment(lang: Lang, secure: boolean): string {
   return `${LANG_COOKIE}=${lang}; Path=/; Max-Age=${LANG_MAX_AGE}; SameSite=Lax${secure ? "; Secure" : ""}`;
 }
 
-/**
- * Saved choice wins (localStorage, then cookie). Otherwise the primary browser
- * language — first `navigator.languages` entry, which is the list the browser
- * also sends as Accept-Language, falling back to `navigator.language`.
- * A tag that starts with "pt" is Portuguese. Every other tag, including an
- * empty one, is English. The page is static and ships both languages; the
- * head script applies this before paint, so the HTML does not vary by header.
- */
+/** English is the primary language; Portuguese is used only after an explicit choice. */
 export function resolveLang(input: {
   stored?: string | null;
   cookie?: string | null;
@@ -44,8 +37,7 @@ export function resolveLang(input: {
   if (isLang(input.stored)) return input.stored;
   const fromCookie = isLang(input.cookie) ? input.cookie : langFromCookie(input.cookie);
   if (fromCookie) return fromCookie;
-  const primary = (input.languages ?? []).map((tag) => tag.trim()).find(Boolean) ?? "";
-  return primary.toLowerCase().startsWith("pt") ? "pt" : "en";
+  return "en";
 }
 
 /** Primary content language, then `navigator.language` when the list is empty. */

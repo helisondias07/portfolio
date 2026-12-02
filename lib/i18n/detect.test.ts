@@ -16,14 +16,14 @@ type Fixture = {
 
 const cases: Fixture[] = [
   { name: "en-US", stored: null, cookie: "", languages: ["en-US", "en"], language: "en-US", expect: "en" },
-  { name: "pt-BR", stored: null, cookie: "", languages: ["pt-BR", "pt", "en-US"], language: "pt-BR", expect: "pt" },
-  { name: "pt language when the list is empty", stored: null, cookie: "", languages: [], language: "pt-PT", expect: "pt" },
+  { name: "pt-BR browser keeps English primary", stored: null, cookie: "", languages: ["pt-BR", "pt", "en-US"], language: "pt-BR", expect: "en" },
+  { name: "pt language when the list is empty keeps English primary", stored: null, cookie: "", languages: [], language: "pt-PT", expect: "en" },
   { name: "en language when the list is empty", stored: null, cookie: "", languages: [], language: "en-US", expect: "en" },
   { name: "missing language is English", stored: null, cookie: "", languages: [], language: "", expect: "en" },
   { name: "es-ES is English", stored: null, cookie: "", languages: ["es-ES", "es"], language: "es-ES", expect: "en" },
-  { name: "languages pt wins over language en", stored: null, cookie: "", languages: ["pt-BR", "en-US"], language: "en-US", expect: "pt" },
+  { name: "browser language does not override English primary", stored: null, cookie: "", languages: ["pt-BR", "en-US"], language: "en-US", expect: "en" },
   { name: "languages en wins over language pt", stored: null, cookie: "", languages: ["en-US", "en"], language: "pt-BR", expect: "en" },
-  { name: "uppercase PT-BR", stored: null, cookie: "", languages: ["PT-BR"], language: "PT-BR", expect: "pt" },
+  { name: "uppercase PT-BR keeps English primary", stored: null, cookie: "", languages: ["PT-BR"], language: "PT-BR", expect: "en" },
   { name: "en-PT is not Portuguese", stored: null, cookie: "", languages: ["en-PT"], language: "en-PT", expect: "en" },
   { name: "stored en overrides a Portuguese browser", stored: "en", cookie: "", languages: ["pt-BR", "pt"], language: "pt-BR", expect: "en" },
   { name: "stored pt overrides an English browser", stored: "pt", cookie: "", languages: ["en-US"], language: "en-US", expect: "pt" },

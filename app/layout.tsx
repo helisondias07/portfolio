@@ -1,28 +1,27 @@
 import type { Metadata, Viewport } from "next";
 import LangMeta from "@/components/LangMeta";
-import ScrollProgress from "@/components/ScrollProgress";
 import VisitBeacon from "@/components/VisitBeacon";
 import { langBootScript } from "@/lib/i18n/boot";
 import { dict } from "@/lib/i18n/dict";
 import "./globals.css";
 
-const description = dict.pt.meta.description;
+const description = dict.en.meta.description;
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://helisondias.vercel.app"),
-  title: dict.pt.meta.title,
+  title: dict.en.meta.title,
   description,
   authors: [{ name: "Helison Dias" }],
   openGraph: {
-    title: dict.pt.meta.title,
+    title: dict.en.meta.title,
     description,
     url: "https://helisondias.vercel.app",
     siteName: "Helison Dias",
     images: [{ url: "/og-2026.png", width: 1200, height: 630, alt: "Helison Dias" }],
-    locale: "pt_BR",
+    locale: "en_US",
     type: "website",
   },
-  twitter: { card: "summary_large_image", title: dict.pt.meta.title, description, images: ["/og-2026.png"] },
+  twitter: { card: "summary_large_image", title: dict.en.meta.title, description, images: ["/og-2026.png"] },
   alternates: { canonical: "/" },
 };
 
@@ -34,7 +33,7 @@ const langScript = langBootScript();
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="pt-BR" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script dangerouslySetInnerHTML={{ __html: langScript }} />
@@ -43,7 +42,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <link rel="preload" href="/fonts/jb.woff2" as="font" type="font/woff2" crossOrigin="" />
       </head>
       <body>
-        <ScrollProgress />
         {children}
         <LangMeta />
         <VisitBeacon />

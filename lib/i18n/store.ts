@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { dict, type Lang } from "./dict";
-import { browserLanguageTags, LANG_KEY, langCookieAssignment, langFromCookie, resolveLang } from "./detect";
+import { LANG_KEY, langCookieAssignment, langFromCookie, resolveLang } from "./detect";
 
 export { LANG_KEY };
 
@@ -21,11 +21,11 @@ function detect(): Lang {
   } catch {
     /* ignore */
   }
-  return resolveLang({ stored, cookie, languages: browserLanguageTags() });
+  return resolveLang({ stored, cookie });
 }
 
 function readInitial(): Lang {
-  if (typeof document === "undefined") return "pt";
+  if (typeof document === "undefined") return "en";
   const preset = document.documentElement.dataset.lang;
   if (preset === "pt" || preset === "en") return preset;
   return detect();
@@ -87,7 +87,7 @@ export function toggleLang() {
 }
 
 export function useLang(): Lang {
-  return useSyncExternalStore(subscribe, getLang, () => "pt");
+  return useSyncExternalStore(subscribe, getLang, () => "en");
 }
 
 declare global {
