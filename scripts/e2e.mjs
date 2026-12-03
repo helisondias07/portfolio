@@ -176,7 +176,6 @@ try {
   const home = await http("/");
   assert.equal(home.status, 200, "home 200");
   assert.match(home.text, /id="projetos"/);
-  assert.match(home.text, /c2-ch /);
   assert.match(home.text, /class="site"/);
   assert.match(home.text, /Helison Dias/);
   assert.match(home.text, /dev full stack com foco em IA/);
@@ -243,7 +242,7 @@ try {
   assert.match(timesheet.text, /Não inventa horas/);
   assert.match(timesheet.text, /joaoraul\.dev\/writing\/timesheet-auto-filler/);
 
-  for (const id of ["fazenda", "cs"]) {
+  for (const id of ["fazenda", "cs", "hotrio"]) {
     const res = await http(`/projetos/${id}`);
     assert.equal(res.status, 404, `${id} must 404, got ${res.status}`);
   }
@@ -265,7 +264,7 @@ try {
   assert.match(sitemap.text, /\/projetos\/sneakers/);
   assert.match(sitemap.text, /\/projetos\/brag/);
   assert.match(sitemap.text, /\/projetos\/timesheet/);
-  assert.doesNotMatch(sitemap.text, /fazenda|supfy/);
+  assert.doesNotMatch(sitemap.text, /fazenda|supfy|hotrio/i);
 
   const shopmind = await http("/projetos/shopmind");
   assert.equal(shopmind.status, 200, "shopmind case");
@@ -476,9 +475,10 @@ try {
     return m ? Number(m[1]) > 0.2 && raw !== start : false;
   }, {}, barBefore);
   await page.evaluate(() => window.scrollTo(0, 0));
-  for (const name of [/King Imports/, /Brag semanal/, /Crítica de planos/, /Loop de agentes/, /Benchmark de serialização/, /Timesheet inteligente/, /HotRio/, /Empório da Música/, /WebCine TV/, /Fit Urban/, /Serralheria/]) {
+  for (const name of [/King Imports/, /Brag semanal/, /Crítica de planos/, /Loop de agentes/, /Benchmark de serialização/, /Timesheet inteligente/, /Empório da Música/, /WebCine TV/, /Fit Urban/, /Serralheria/]) {
     assert.match(chapters.rail, name, `missing rail card ${name}`);
   }
+  assert.doesNotMatch(chapters.rail, /HotRio/i);
   assert.doesNotMatch(chapters.rail, /Supfy|ShopMind|Sneakers New/);
 
   const roleButtons = await page.$$eval(".c2-roles-chips button", (els) =>

@@ -3,13 +3,6 @@ import "./portfolio.css";
 
 const projects = [
   {
-    name: "OasisEco",
-    description: [
-      "Plataforma multiagente do Grupo Oásis, com um orquestrador e agentes especialistas.",
-      "Grupo Oásis' multi-agent platform, built around an orchestrator and specialist agents.",
-    ],
-  },
-  {
     name: "ShopMind",
     description: [
       "Agente de atendimento com RAG, fontes citadas e transferência para uma pessoa; 17/17 avaliações aprovadas.",
@@ -32,6 +25,24 @@ const projects = [
     ],
   },
   {
+    name: "Supfy",
+    description: [
+      "Validação de pedidos em texto livre contra um catálogo central, com n8n e fallback local.",
+      "Free-text order validation against a central catalog, with n8n and a local fallback.",
+    ],
+    links: [
+      ["Demo", "https://supfy-mvp.vercel.app"],
+      ["GitHub", "https://github.com/helisondias07/supfy-mvp"],
+    ],
+  },
+  {
+    name: "OasisEco",
+    description: [
+      "Plataforma multiagente do Grupo Oásis, com um orquestrador e agentes especialistas.",
+      "Grupo Oásis' multi-agent platform, built around an orchestrator and specialist agents.",
+    ],
+  },
+  {
     name: "HELIOS",
     description: [
       "Assistente desktop com IA para reuniões e live coding, com transcrição de fala em menos de 2 s.",
@@ -46,18 +57,7 @@ const projects = [
       "26 pricing calculators for marketplace sellers, running in the browser.",
     ],
     links: [["Demo", "https://calcseller.helison.workers.dev"]],
-  },
-  {
-    name: "Supfy",
-    description: [
-      "Validação de pedidos em texto livre contra um catálogo central, com n8n e fallback local.",
-      "Free-text order validation against a central catalog, with n8n and a local fallback.",
-    ],
-    links: [
-      ["Demo", "https://supfy-mvp.vercel.app"],
-      ["GitHub", "https://github.com/helisondias07/supfy-mvp"],
-    ],
-  },
+  }
 ] as const;
 
 const experience = [

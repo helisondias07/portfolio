@@ -13,7 +13,6 @@ const RAIL_ORDER = [
   "mckhome",
   "tubaraocenter",
   "lojaultra",
-  "hotrio",
   "serralheria",
   "useloft",
   "loop",

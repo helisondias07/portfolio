@@ -87,7 +87,7 @@ test("published catalog keeps Empório and WebCine as authored work", () => {
   assert.equal(projectLane(emporio), "authored");
   assert.equal(projectLane(webcine), "authored");
   assert.equal(projectLane(projectById("fiturban")!), "storefront");
-  assert.equal(publishedProjectIds().length, projects.length + 5);
+  assert.equal(publishedProjectIds().length, projects.length + 4);
 });
 
 test("filters only return published projects and empty lists stay empty", () => {
@@ -214,7 +214,10 @@ test("ShopMind and Sneakers New are published cases and Supfy is gone", () => {
   assert.equal(rail.some((item) => /supfy/i.test(item.id + item.name + item.href)), false);
   assert.ok(rail.some((item) => item.id === "kingimports"));
   assert.ok(rail.some((item) => item.id === "benchmark"));
-  assert.ok(rail.some((item) => item.id === "hotrio"));
+  assert.ok(!rail.some((item) => item.id === "hotrio"));
+  assert.ok(projects.some((project) => project.id === "hotrio"));
+  assert.equal(isPublishedProjectId("hotrio"), false);
+  assert.equal(projectById("hotrio"), undefined);
   assert.equal(rail.length, publishedProjects().filter((project) => !FEATURED_ORDER.includes(project.id as (typeof FEATURED_ORDER)[number])).length);
 });
 
