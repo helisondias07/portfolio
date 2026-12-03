@@ -44,7 +44,10 @@ function experimentToProject(item: ExperimentRecord): Project {
 }
 
 export function publishedProjects(): Project[] {
-  return [...projects, ...publicExperiments().map(experimentToProject)];
+  return [
+    ...projects.filter((project) => project.id !== "hotrio"),
+    ...publicExperiments().map(experimentToProject),
+  ];
 }
 
 export function publishedProjectIds(): string[] {
