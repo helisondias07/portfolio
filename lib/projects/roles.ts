@@ -130,8 +130,8 @@ const EXTERNAL: RoleCardSeed[] = [
     repo: "https://github.com/helisondias07/portfolio-painel-ia",
     evidence: {
       label: [
-        "30/30 no conjunto de ajuste · 15/20 no holdout inédito (75%)",
-        "30/30 on the tuning set · 15/20 on the unseen holdout (75%)",
+        "Relatório de avaliação",
+        "Evaluation report",
       ],
       href: "https://github.com/helisondias07/portfolio-painel-ia#readme",
     },

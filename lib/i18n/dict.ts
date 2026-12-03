@@ -109,9 +109,9 @@ const stackBody = "React, Next.js, Vue.js, TypeScript, JavaScript, HTML5, CSS3, 
 export const dict: Record<Lang, Dict> = {
   pt: {
     meta: {
-      title: "Helison Dias — AI Engineer · Full Stack Engineer · Data Engineer",
+      title: "Helison Dias — AI Engineer · Full Stack Engineer",
       description:
-        "Helison Dias — AI Engineer, desenvolvedor Full Stack e de Dados. Agentes de IA, produtos com LLM e software em produção para mais de 15 lojas.",
+        "Helison Dias — AI Engineer e desenvolvedor Full Stack. Agentes de IA, produtos com LLM e software em produção para mais de 15 lojas.",
       htmlLang: "pt-BR",
       locale: "pt_BR",
     },
@@ -126,10 +126,10 @@ export const dict: Record<Lang, Dict> = {
     langToggle: { label: "Idioma: português. Mudar para inglês" },
     theme: { label: "Alternar tema claro/escuro" },
     hero: {
-      tag: "AI Engineer · Full Stack Engineer · Data Engineer",
+      tag: "AI Engineer · Full Stack Engineer",
       name: "Helison Dias",
-      role: "AI Engineer · Full Stack Engineer · Data Engineer",
-      headline: "AI Engineer · Full Stack Engineer · Data Engineer",
+      role: "AI Engineer · Full Stack Engineer",
+      headline: "AI Engineer · Full Stack Engineer",
       ctaProjects: "Ver projetos",
       ctaContact: "Falar comigo",
       terminal: "Terminal",
@@ -147,7 +147,7 @@ export const dict: Record<Lang, Dict> = {
       cmds: [
         ["sobreMim", [
           ["", "Helison Dias"],
-          ["", "AI Engineer · Full Stack Engineer · Data Engineer"],
+          ["", "AI Engineer · Full Stack Engineer"],
           ["", "Bom Jardim, RJ (remoto)"],
         ]],
         ["exp", [
@@ -192,7 +192,7 @@ export const dict: Record<Lang, Dict> = {
     projectsUi: {
       kicker: "Cases selecionados",
       title: "Projetos",
-      lede: "Storefronts em produção, mais o processo nos projetos autorais — agente de atendimento, sala de cinema e MVPs públicos no GitHub.",
+      lede: "Lojas virtuais em produção, mais o processo nos projetos autorais — agente de atendimento, sala de cinema e MVPs públicos no GitHub.",
       featured: "Case em destaque",
       carousel: "carrossel",
       carouselLabel: "Projetos",
@@ -260,9 +260,9 @@ export const dict: Record<Lang, Dict> = {
   },
   en: {
     meta: {
-      title: "Helison Dias — AI Engineer · Full Stack Engineer · Data Engineer",
+      title: "Helison Dias — AI Engineer · Full Stack Engineer",
       description:
-        "Helison Dias — AI Engineer, Full Stack Developer and Data Engineer. AI agents, LLM-powered products and production software for 15+ stores.",
+        "Helison Dias — AI Engineer and Full Stack Developer. AI agents, LLM-powered products and production software for 15+ stores.",
       htmlLang: "en",
       locale: "en_US",
     },
@@ -277,10 +277,10 @@ export const dict: Record<Lang, Dict> = {
     langToggle: { label: "Language: English. Switch to Portuguese" },
     theme: { label: "Toggle light and dark theme" },
     hero: {
-      tag: "AI Engineer · Full Stack Engineer · Data Engineer",
+      tag: "AI Engineer · Full Stack Engineer",
       name: "Helison Dias",
-      role: "AI Engineer · Full Stack Engineer · Data Engineer",
-      headline: "AI Engineer · Full Stack Engineer · Data Engineer",
+      role: "AI Engineer · Full Stack Engineer",
+      headline: "AI Engineer · Full Stack Engineer",
       ctaProjects: "See work",
       ctaContact: "Get in touch",
       terminal: "Terminal",

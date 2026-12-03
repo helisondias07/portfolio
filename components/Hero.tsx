@@ -7,7 +7,7 @@ export default function Hero() {
       <div className="portfolio-hero-inner">
         <p className="portfolio-eyebrow"><Tx pt="Portfólio · Remoto" en="Portfolio · Remote" /></p>
         <h1>{dict.en.hero.name}</h1>
-        <p className="portfolio-hero-role"><Tx pt="AI Engineer · Engenheiro Full Stack · Engenheiro de Dados" en="AI Engineer · Full Stack Engineer · Data Engineer" /></p>
+        <p className="portfolio-hero-role"><Tx pt="AI Engineer · Engenheiro Full Stack" en="AI Engineer · Full Stack Engineer" /></p>
         <p className="portfolio-hero-summary">
           <Tx
             pt="Construo agentes de IA, produtos com LLM e software full stack para operações reais."

@@ -16,8 +16,8 @@ const projects = [
   {
     name: "Raiz Insights",
     description: [
-      "Painel Text-to-SQL com LLM local; 75% (15/20) em um conjunto holdout inédito.",
-      "Text-to-SQL analytics panel with a local LLM; 75% (15/20) on an unseen holdout.",
+      "Painel Text-to-SQL com Qwen 2.5 Coder via Ollama local. A demo pública usa dados fictícios e respostas pré-geradas, sem LLM.",
+      "Text-to-SQL analytics panel with Qwen 2.5 Coder through local Ollama. The public demo uses fictional data and pre-generated answers, with no LLM.",
     ],
     links: [
       ["Demo", "https://portfolio-painel-ia.vercel.app"],
@@ -38,8 +38,8 @@ const projects = [
   {
     name: "OasisEco",
     description: [
-      "Plataforma multiagente do Grupo Oásis, com um orquestrador e agentes especialistas.",
-      "Grupo Oásis' multi-agent platform, built around an orchestrator and specialist agents.",
+      "Plataforma multiagente do Grupo Oásis, com um orquestrador e agentes especialistas. Sem demo pública.",
+      "Grupo Oásis' multi-agent platform, built around an orchestrator and specialist agents. No public demo.",
     ],
   },
   {
@@ -92,7 +92,7 @@ export default function C2Sections() {
             />
           </p>
           <ul className="portfolio-keywords">
-            <li><Tx pt="Amplo conhecimento de TypeScript, JavaScript, React, Next.js e REST APIs, criando storefronts de mais de 15 lojas virtuais em produção (Wake, Nuvemshop)." en="Extensive knowledge of TypeScript, JavaScript, React, Next.js and REST APIs, building storefronts for 15+ e-commerce stores live in production (Wake, Nuvemshop)." /></li>
+            <li><Tx pt="Amplo conhecimento de TypeScript, JavaScript, React, Next.js e REST APIs, desenvolvendo interfaces para mais de 15 lojas virtuais em produção (Wake, Nuvemshop)." en="Extensive knowledge of TypeScript, JavaScript, React, Next.js and REST APIs, building storefronts for 15+ e-commerce stores live in production (Wake, Nuvemshop)." /></li>
             <li><Tx pt="Experiência sólida construindo agentes de IA e apps com LLM: tool/function calling, MCP, n8n, Node.js, webhooks e API oficial do WhatsApp Business, com transbordo para humano." en="Solid experience building AI agents and LLM apps: tool/function calling, MCP, n8n, Node.js, webhooks and the WhatsApp Business API, with human handoff." /></li>
             <li><Tx pt="Experiência prática com sistemas multiagente, RAG, LangGraph, guardrails e avaliações automatizadas de LLM; Python (FastAPI, pandas, pytest); Playwright E2E, Docker e CI/CD com GitHub Actions." en="Hands-on experience with multi-agent systems, RAG, LangGraph, guardrails and automated LLM evals; Python (FastAPI, pandas, pytest); Playwright E2E, Docker and GitHub Actions CI/CD." /></li>
             <li><Tx pt="Conhecimento sólido de SQL (PostgreSQL, SQLite, MySQL), Text-to-SQL, pipelines de dados e análise de testes A/B." en="Solid knowledge of SQL (PostgreSQL, SQLite, MySQL), Text-to-SQL, data pipelines and A/B test analysis." /></li>
